@@ -39,13 +39,17 @@ function Login() {
   const handleSubmit = (event) => {
     event.preventDefault()
     if (loginData.username && loginData.password) { // Login form is fully completed
-      publicApi.post('/auth/login', loginData)
+      const formData = new URLSearchParams()
+      formData.append('username', loginData.username)
+      formData.append('password', loginData.password)
+      publicApi.post('/auth/login', formData)
         .then(res => { // Login is accepted
-          const token = res.data.token
+          const token = res.data['access_token']
           localStorage.setItem(process.env.REACT_APP_TOKEN, token);
           navigate('/dashboard')
         })
         .catch(err => { // Login is rejected
+          console.error(err.response.data.detail)
           alert(err.response.data.detail)
         })
     } else if (loginData.username && !loginData.password) { // Login is missing password

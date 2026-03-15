@@ -2,6 +2,7 @@
 import { Navigate, Outlet } from 'react-router-dom';
 import React, { useEffect, useState } from "react";
 import privateApi from "../api/privateApi";
+import {validateToken} from "../utils/Auth";
 
 /**
  * Preforms a check on all endpoints to ensure token is valid and the user has access to the requested page.
@@ -18,11 +19,11 @@ function ProtectedRoutes() {
    * is present, the privateApi is used to verify if the token is still valid.
    */
   useEffect(() => {
-    if (!token) { // No token found
+    if (!token || !validateToken()) { // No token found
       setValidToken(false);
       return;
     }
-    privateApi.get('/auth/verify')
+    privateApi.post('/auth/verify')
       .then(() => { // Token successfully verified on the backend
         setValidToken(true)
       })

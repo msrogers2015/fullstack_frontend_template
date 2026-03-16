@@ -4,11 +4,11 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import ProtectRoutes from "./routes/ProtectRoutes";
 // Pages
 import Homepage from "./pages/Homepage";
-import Login from './pages/Auth/Login';
-import Dashboard from "./pages/Base/Dashboard";
+import Login from './pages/Login';
+import Dashboard from "./pages/Protected/Dashboard";
+import ErrorPage from "./pages/ErrorPage";
 //Styles
 import './App.scss';
-import UserProfile from "./pages/Users/Profile";
 
 function App() {
   return (
@@ -17,10 +17,10 @@ function App() {
         {/* Unprotected Routes */}
         <Route path='/login' element={<Login />} />
         <Route path='/' element={<Homepage />} />
+        <Route path='*' element={<ErrorPage code={404} />} />
         {/* Protected Routes */}
         <Route element={<ProtectRoutes />}>
           <Route path='/dashboard' element={<Dashboard />} />
-          <Route path='/profile' element={<UserProfile />} />
         </Route>
       </Routes>
     </BrowserRouter>

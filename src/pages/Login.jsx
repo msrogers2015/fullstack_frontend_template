@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import publicApi from "../../api/publicApi";
+import publicApi from "../api/publicApi";
 import Form from 'react-bootstrap/Form';
 import Button from 'react-bootstrap/Button';
 import Row from 'react-bootstrap/Row';

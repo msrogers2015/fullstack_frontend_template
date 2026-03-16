@@ -7,7 +7,7 @@ function Dashboard() {
 
   return (
     <>
-     Welcome {user['full_name'].split(' ')[0]}
+     Welcome!
       <LogoutButton buttonType={'outline'} />
     </>
   )

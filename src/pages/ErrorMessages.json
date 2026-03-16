@@ -1,0 +1,65 @@
+{
+  "401": {
+    "code": 401,
+    "heading": "Unauthorized",
+    "message": "Please log in to view this page.",
+    "redirectTo": "/login",
+    "redirectLabel": "Back to Login"
+  },
+  "403": {
+    "code": 403,
+    "heading": "Forbidden",
+    "message": "You do not have permission to view this page. If you believe this is a mistake, contact your administrator.",
+    "redirectTo": "/",
+    "redirectLabel": "Back to Home"
+  },
+  "404": {
+    "code": 404,
+    "heading": "Page Not Found",
+    "message": "The page you are looking for doesn't exist or has been moved.",
+    "redirectTo": "/",
+    "redirectLabel": "Back to Home"
+  },
+  "429": {
+    "code": 429,
+    "heading": "Too Many Requests",
+    "message": "Too many requests have been made to the server. Please wait a moment before trying again.",
+    "redirectTo": "/",
+    "redirectLabel": "Back to Home"
+  },
+  "500": {
+    "code": 500,
+    "heading": "Internal Server Error",
+    "message": "An unexpected error occurred on our end. Please try again or contact support if the problem persists.",
+    "redirectTo": "/",
+    "redirectLabel": "Back to Home"
+  },
+  "502": {
+    "code": 502,
+    "heading": "Bad Gateway",
+    "message": "The server received an invalid response. Please try again later.",
+    "redirectTo": "/",
+    "redirectLabel": "Back to Home"
+  },
+  "503": {
+    "code": 503,
+    "heading": "Service Unavailable",
+    "message": "We're temporarily down for maintenance. Please check back shortly.",
+    "redirectTo": "/",
+    "redirectLabel": "Back to Home"
+  },
+  "504": {
+    "code": 504,
+    "heading": "Gateway Timeout",
+    "message": "The server took too long to respond. Please check your connection and try again.",
+    "redirectTo": "/",
+    "redirectLabel": "Back to Home"
+  },
+  "default": {
+    "code": null,
+    "heading": "Something Went Wrong",
+    "message": "An unexpected error occurred. Please try again or contact support if the problem persists.",
+    "redirectTo": "/",
+    "redirectLabel": "Back to Home"
+  }
+}

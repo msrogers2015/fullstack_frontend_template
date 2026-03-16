@@ -45,6 +45,9 @@ function LogoutButton({buttonType, customClasses=null}) {
       case 'outline':
       case 'filled':
         return (standardButton())
+      default:
+        console.warn(`LogoutButton: unknown buttonType "${buttonType}, returning standardButton instead.`)
+        return (standardButton())
     }
   }
 
